@@ -1,7 +1,7 @@
 # Hi, I'm Vijayakumar Zayapalane ('Z')
 
 👋 **About Me**  
-- I’m a Data Engineer with **7 years of experience** specializing in building scalable data platforms, data pipelines, and data analytics solutions.  
+- I’m a Data Engineer with **8 years of experience** specializing in building scalable data platforms, data pipelines, and data analytics solutions.  
 - Passionate about **open-source tools**, **cloud-native architectures**, and **data-driven decision-making**.  
 
 📄 **Technical Expertise**  
@@ -20,7 +20,6 @@
 - Data Engineering, Business Analytics, Big Data Solutions, or anything **Data**!  
 
 🌱 **What I'm Currently Learning**  
-- Advanced Kafka Data Streaming.  
 - Integrating AI/ML with data platforms.
 - Generative AI and MLOps
 
